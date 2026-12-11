@@ -1,6 +1,6 @@
 <?php
 // Project: Attendance Management System
-// Created by: Brahmia Ilyes, Bouldjennet Zakaria, Bourezg Ibrahim, Student 4, Student 5
+// Created by: Brahmia Ilyes, Bouldjennet Zakaria, Bourezg Ibrahim ilyas
 
 // Connect to MySQL server
 $dbLocalhost = mysqli_connect("localhost", "root", "")
